@@ -1,5 +1,5 @@
 {
-  "name": "mdui",
+  "name": "@oasisakari/mdui",
   "version": "2.1.4",
   "description": "实现 material you 设计规范的 Web Components 组件库",
   "type": "module",
@@ -29,7 +29,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/zdhxiong/mdui.git"
+    "url": "https://github.com/OasisAkari/mdui.git"
   },
   "keywords": [
     "Material Design",
@@ -47,6 +47,7 @@
   "bugs": {
     "url": "https://github.com/zdhxiong/mdui/issues"
   },
+  "contributors": ["oasisakari <oasisakari@gmail.com>"],
   "homepage": "https://www.mdui.org",
   "dependencies": {
     "@lit/localize": "^0.12.2",
